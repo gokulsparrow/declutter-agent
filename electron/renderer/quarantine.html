@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Quarantine Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+      <h1 style="margin: 0;">Quarantine</h1>
+      <button onclick="window.location.href='home.html'" class="secondary">Back to Home</button>
+    </div>
+    
+    <p>Files safely quarantined here will be permanently deleted after 30 days.</p>
+    
+    <div class="card">
+      <table id="quarantine-table">
+        <thead>
+          <tr>
+            <th>Original File Path</th>
+            <th>Quarantined On</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="quarantine-list"></tbody>
+      </table>
+    </div>
+  </div>
+  
+  <script src="quarantine.js"></script>
+</body>
+</html>

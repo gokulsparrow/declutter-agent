@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Declutter Agent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Declutter Agent</h1>
+    <p>Select a folder to scan for duplicates, old files, and clutter.</p>
+    
+    <div id="ollama-warning" class="card" style="display: none; background: rgba(239, 68, 68, 0.1); border: 1px solid var(--danger-color); margin-bottom: 20px;">
+      <h3 style="color: var(--danger-color); margin-top: 0;">Offline AI Not Detected</h3>
+      <p>This app runs 100% offline using local AI, which requires <a href="https://ollama.com" target="_blank" style="color: var(--primary-color);">Ollama</a> to be running.</p>
+      <p style="margin-bottom: 0;">Please install Ollama, then run this command in your terminal:<br><code style="background: rgba(0,0,0,0.3); padding: 4px 8px; border-radius: 4px; margin-top: 10px; display: inline-block;">ollama run phi3:mini</code></p>
+    </div>
+    
+    <div class="actions">
+      <button id="select-folder-btn">Select Folder</button>
+      <span id="selected-folder-path">No folder selected</span>
+    </div>
+    
+    <button id="scan-btn" disabled>Scan Now</button>
+    
+    <div id="status-container" style="display:none;">
+      <p id="status-text">Scanning and analyzing... this may take a minute.</p>
+    </div>
+    
+    <div style="margin-top: 40px; border-top: 1px solid var(--border-color); padding-top: 20px; display: flex; gap: 15px;">
+      <button onclick="window.location.href='quarantine.html'" class="secondary">Manage Quarantine</button>
+      <button onclick="window.location.href='preferences.html'" class="secondary">AI Preferences</button>
+    </div>
+  </div>
+  
+  <script src="home.js"></script>
+</body>
+</html>

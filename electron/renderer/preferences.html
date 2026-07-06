@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Preferences Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+      <h1 style="margin: 0;">AI Preferences</h1>
+      <button onclick="window.location.href='home.html'" class="secondary">Back to Home</button>
+    </div>
+    
+    <p>These are the rules the AI has learned from your previous choices.</p>
+    
+    <div class="card">
+      <table id="pref-table">
+        <thead>
+          <tr>
+            <th>Learned Rule</th>
+            <th style="width: 100px;">Action</th>
+          </tr>
+        </thead>
+        <tbody id="pref-list"></tbody>
+      </table>
+    </div>
+  </div>
+  
+  <script src="preferences.js"></script>
+</body>
+</html>

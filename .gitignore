@@ -1,0 +1,19 @@
+# Node/Electron
+electron/node_modules/
+electron/dist*/
+electron/*.exe
+
+# Python/Backend
+backend/.venv/
+**/__pycache__/
+backend/build/
+backend/dist/
+backend/*.spec
+*.db
+backend/declutter_agent.log
+backend/.declutter_trash/
+
+# General
+.DS_Store
+*.log
+.env

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Review Action Plan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="dashboard-header">
+      <div class="header-content">
+        <h1>Proposed Action Plan</h1>
+        <p id="taxonomy-text">Loading...</p>
+      </div>
+      <div class="stats-card">
+        <h2 id="savings-text">Calculating...</h2>
+        <p>Total Estimated Space Savings</p>
+      </div>
+    </div>
+    
+    <div class="chart-container card" style="max-width: 400px; margin: 0 auto 30px auto;">
+      <canvas id="savingsChart"></canvas>
+    </div>
+    
+    <div class="card">
+      <h2>Delete Candidates (Quarantine)</h2>
+      <table id="delete-table">
+        <thead>
+          <tr>
+            <th class="checkbox-cell"></th>
+            <th>Preview</th>
+            <th>File Name</th>
+            <th>Size</th>
+            <th>Type</th>
+            <th>Rationale</th>
+          </tr>
+        </thead>
+        <tbody id="delete-list"></tbody>
+      </table>
+    </div>
+    
+    <div class="card">
+      <h2>Compress Candidates</h2>
+      <table id="compress-table">
+        <thead>
+          <tr>
+            <th class="checkbox-cell"></th>
+            <th>Preview</th>
+            <th>File Name</th>
+            <th>Size</th>
+            <th>Type</th>
+            <th>Rationale</th>
+          </tr>
+        </thead>
+        <tbody id="compress-list"></tbody>
+      </table>
+    </div>
+    
+    <div class="actions">
+      <button id="apply-btn">Approve & Apply</button>
+      <button id="cancel-btn" class="secondary">Cancel</button>
+    </div>
+    
+    <div id="status-container" style="display:none;">
+      <p id="status-text">Applying plan...</p>
+    </div>
+  </div>
+  
+  <script src="review.js"></script>
+</body>
+</html>

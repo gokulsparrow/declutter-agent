@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Declutter Agent</title>
+  </head>
+  <body>
+    <h1>Declutter Agent Started</h1>
+    <p id="status">Connecting to backend...</p>
+    <script>
+      fetch('http://127.0.0.1:8765/health')
+        .then(response => response.json())
+        .then(data => {
+          document.getElementById('status').innerText = 'Backend status: ' + data.status;
+        })
+        .catch(error => {
+          document.getElementById('status').innerText = 'Backend error: ' + error.message;
+        });
+    </script>
+  </body>
+</html>

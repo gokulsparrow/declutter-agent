@@ -1,0 +1,32 @@
+{
+  "name": "electron",
+  "version": "1.0.0",
+  "description": "An AI-powered offline decluttering tool.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-packager . \"Declutter Agent\" --platform=win32 --arch=x64 --out=dist --overwrite --extra-resource=../backend/dist/backend.exe"
+  },
+  "keywords": [],
+  "author": "Declutter Team",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^30.5.1",
+    "@electron/packager": "^18.3.3"
+  },
+  "build": {
+    "appId": "com.seerpilot.declutteragent",
+    "productName": "Declutter Agent",
+    "win": {
+      "target": "nsis"
+    },
+    "extraResources": [
+      {
+        "from": "../backend/dist/backend.exe",
+        "to": "backend.exe"
+      }
+    ]
+  },
+  "dependencies": {}
+}
